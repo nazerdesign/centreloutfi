@@ -113,14 +113,7 @@ export default function Contact() {
               <p className="text-xs text-warm-gray uppercase tracking-wider">Téléphone</p>
               <p className="font-semibold text-charcoal">+212 642 737 390</p>
             </div>
-          </div>
-          <div className="flex items-center gap-4 bg-white/60 backdrop-blur-sm rounded-xl p-5 border border-blush/30">
-            <Clock className="w-6 h-6 text-gold flex-shrink-0" />
-            <div>
-              <p className="text-xs text-warm-gray uppercase tracking-wider">Horaires</p>
-              <p className="font-semibold text-charcoal">Lun - Sam: 9h - 19h</p>
-            </div>
-          </div>
+          </div> 
           <div className="flex items-center gap-4 bg-white/60 backdrop-blur-sm rounded-xl p-5 border border-blush/30">
             <MapPin className="w-6 h-6 text-gold flex-shrink-0" />
             <div>
